@@ -1,438 +1,438 @@
 {
-  "checked_at": "2026-12-19T12:03:14Z",
+  "checked_at": "2026-12-20T12:12:43Z",
   "rate_limited": 0,
   "layers": {
     "nj_air_permits": {
       "ok": true,
       "problem": null,
       "count": 17001,
-      "ms": 332
+      "ms": 321
     },
     "nj_archaeological_grid": {
       "ok": true,
       "problem": null,
-      "count": 5793,
-      "ms": 163
+      "count": 5788,
+      "ms": 234
     },
     "nj_bridges": {
       "ok": true,
       "problem": null,
       "count": 7878,
-      "ms": 1943
+      "ms": 861
     },
     "nj_brownfield_areas": {
       "ok": true,
       "problem": null,
       "count": 39,
-      "ms": 728
+      "ms": 1071
     },
     "nj_brownfield_inventory": {
       "ok": true,
       "problem": null,
       "count": 818,
-      "ms": 112
+      "ms": 132
     },
     "nj_bus_lines": {
       "ok": true,
       "problem": null,
       "count": 267,
-      "ms": 320
+      "ms": 329
     },
     "nj_bus_stops": {
       "ok": true,
       "problem": null,
       "count": 19741,
-      "ms": 325
+      "ms": 304
     },
     "nj_c1_waters": {
       "ok": true,
       "problem": null,
       "count": 100059,
-      "ms": 180
+      "ms": 135
     },
     "nj_cafra_zone": {
       "ok": true,
       "problem": null,
       "count": 158,
-      "ms": 137
+      "ms": 178
     },
     "nj_child_care": {
       "ok": true,
       "problem": null,
       "count": 4073,
-      "ms": 38269
+      "ms": 300
     },
     "nj_colleges": {
       "ok": true,
       "problem": null,
       "count": 78,
-      "ms": 4044
+      "ms": 1429
     },
     "nj_congressional_districts": {
       "ok": true,
       "problem": null,
       "count": 12,
-      "ms": 1487
+      "ms": 743
     },
     "nj_contaminated_sites": {
       "ok": true,
       "problem": null,
       "count": 12629,
-      "ms": 472
+      "ms": 435
     },
     "nj_cso_outfalls": {
       "ok": true,
       "problem": null,
       "count": 211,
-      "ms": 123
+      "ms": 160
     },
     "nj_deed_notices": {
       "ok": true,
       "problem": null,
       "count": 4357,
-      "ms": 209
+      "ms": 147
     },
     "nj_election_districts": {
       "ok": true,
       "problem": null,
       "count": 6348,
-      "ms": 4479
+      "ms": 1772
     },
     "nj_electric_utilities": {
       "ok": true,
       "problem": null,
       "count": 51,
-      "ms": 137
+      "ms": 92
     },
     "nj_flood_zones": {
       "ok": true,
       "problem": null,
       "count": 109075,
-      "ms": 382
+      "ms": 264
     },
     "nj_fuel_stations": {
       "ok": true,
       "problem": null,
       "count": 1773,
-      "ms": 121
+      "ms": 100
     },
     "nj_gas_utilities": {
       "ok": true,
       "problem": null,
       "count": 33,
-      "ms": 238
+      "ms": 99
     },
     "nj_groundwater_cea": {
       "ok": true,
       "problem": null,
       "count": 7015,
-      "ms": 273
+      "ms": 204
     },
     "nj_groundwater_cke": {
       "ok": true,
       "problem": null,
       "count": 240,
-      "ms": 130
+      "ms": 320
     },
     "nj_groundwater_recharge": {
       "ok": true,
       "problem": null,
       "count": 191436,
-      "ms": 268
+      "ms": 345
     },
     "nj_high_injury_network": {
       "ok": true,
       "problem": null,
       "count": 145,
-      "ms": 569
+      "ms": 631
     },
     "nj_highlands_areas": {
       "ok": true,
       "problem": null,
       "count": 7,
-      "ms": 333
+      "ms": 116
     },
     "nj_historic_districts": {
       "ok": true,
       "problem": null,
-      "count": 2070,
-      "ms": 159
+      "count": 2042,
+      "ms": 247
     },
     "nj_historic_properties": {
       "ok": true,
       "problem": null,
-      "count": 148056,
-      "ms": 584
+      "count": 147161,
+      "ms": 329
     },
     "nj_hospitals": {
       "ok": true,
       "problem": null,
       "count": 71,
-      "ms": 2930
+      "ms": 1035
     },
     "nj_land_capacity": {
       "ok": true,
       "problem": null,
       "count": 26707,
-      "ms": 2103
+      "ms": 1775
     },
     "nj_land_use": {
       "ok": true,
       "problem": null,
       "count": 590537,
-      "ms": 646
+      "ms": 337
     },
     "nj_landfills": {
       "ok": true,
       "problem": null,
       "count": 412,
-      "ms": 142
+      "ms": 106
     },
     "nj_legislative_districts": {
       "ok": true,
       "problem": null,
       "count": 40,
-      "ms": 2408
+      "ms": 603
     },
     "nj_libraries": {
       "ok": true,
       "problem": null,
       "count": 447,
-      "ms": 729
+      "ms": 678
     },
     "nj_long_term_care": {
       "ok": true,
       "problem": null,
       "count": 730,
-      "ms": 634
+      "ms": 553
     },
     "nj_meadowlands_district": {
       "ok": true,
       "problem": null,
       "count": 1,
-      "ms": 103
+      "ms": 216
     },
     "nj_mitigation_banks": {
       "ok": true,
       "problem": null,
       "count": 23,
-      "ms": 115
+      "ms": 165
     },
     "nj_mitigation_service_areas": {
       "ok": true,
       "problem": null,
       "count": 22,
-      "ms": 166
+      "ms": 418
     },
     "nj_ms4_inlets": {
       "ok": true,
       "problem": null,
       "count": 77613,
-      "ms": 694
+      "ms": 266
     },
     "nj_ms4_outfalls": {
       "ok": true,
       "problem": null,
       "count": 73793,
-      "ms": 458
+      "ms": 211
     },
     "nj_natural_heritage_sites": {
       "ok": true,
       "problem": null,
       "count": 343,
-      "ms": 246
+      "ms": 111
     },
     "nj_njpdes_facilities": {
       "ok": true,
       "problem": null,
       "count": 3574,
-      "ms": 161
+      "ms": 102
     },
     "nj_overburdened_communities": {
       "ok": true,
       "problem": null,
       "count": 3180,
-      "ms": 2047
+      "ms": 434
     },
     "nj_parcels": {
       "ok": true,
       "problem": null,
       "count": 3481240,
-      "ms": 4971
+      "ms": 1714
     },
     "nj_pinelands_area": {
       "ok": true,
       "problem": null,
       "count": 1,
-      "ms": 149
+      "ms": 2634
     },
     "nj_power_plants": {
       "ok": true,
       "problem": null,
       "count": 77,
-      "ms": 128
+      "ms": 129
     },
     "nj_preserved_farmland": {
       "ok": true,
       "problem": null,
       "count": 8983,
-      "ms": 713
+      "ms": 462
     },
     "nj_rail_lines": {
       "ok": true,
       "problem": null,
       "count": 13,
-      "ms": 478
+      "ms": 348
     },
     "nj_rail_stations": {
       "ok": true,
       "problem": null,
       "count": 234,
-      "ms": 652
+      "ms": 384
     },
     "nj_redevelopment_areas": {
       "ok": true,
       "problem": null,
       "count": 757,
-      "ms": 140
+      "ms": 262
     },
     "nj_rehabilitation_areas": {
       "ok": true,
       "problem": null,
       "count": 225,
-      "ms": 619
+      "ms": 497
     },
     "nj_roads": {
       "ok": true,
       "problem": null,
       "count": 489623,
-      "ms": 1776
+      "ms": 1814
     },
     "nj_school_districts_elementary": {
       "ok": true,
       "problem": null,
       "count": 171,
-      "ms": 597
+      "ms": 587
     },
     "nj_school_districts_secondary": {
       "ok": true,
       "problem": null,
       "count": 46,
-      "ms": 528
+      "ms": 660
     },
     "nj_school_districts_unified": {
       "ok": true,
       "problem": null,
       "count": 339,
-      "ms": 316
+      "ms": 778
     },
     "nj_schools": {
       "ok": true,
       "problem": null,
       "count": 3736,
-      "ms": 395
+      "ms": 730
     },
     "nj_sewer_service_areas": {
       "ok": true,
       "problem": null,
       "count": 1287,
-      "ms": 163
+      "ms": 120
     },
     "nj_soils": {
       "ok": true,
       "problem": null,
       "count": 116800,
-      "ms": 570
+      "ms": 539
     },
     "nj_streams": {
       "ok": true,
       "problem": null,
       "count": 269525,
-      "ms": 304
+      "ms": 161
     },
     "nj_subwatersheds": {
       "ok": true,
       "problem": null,
       "count": 970,
-      "ms": 214
+      "ms": 87
     },
     "nj_tax_blocks": {
       "ok": true,
       "problem": null,
       "count": 165961,
-      "ms": 950
+      "ms": 916
     },
     "nj_tidal_flood_elevation": {
       "ok": true,
       "problem": null,
       "count": 54571,
-      "ms": 3766
+      "ms": 1516
     },
     "nj_tidelands_claims": {
       "ok": true,
       "problem": null,
       "count": 28697,
-      "ms": 193
+      "ms": 120
     },
     "nj_transition_areas_loi": {
       "ok": true,
       "problem": null,
       "count": 2152,
-      "ms": 174
+      "ms": 465
     },
     "nj_urban_enterprise_zones": {
       "ok": true,
       "problem": null,
       "count": 37,
-      "ms": 468
+      "ms": 263
     },
     "nj_wards": {
       "ok": true,
       "problem": null,
       "count": 829,
-      "ms": 6458
+      "ms": 2646
     },
     "nj_water_purveyors": {
       "ok": true,
       "problem": null,
       "count": 566,
-      "ms": 111
+      "ms": 86
     },
     "nj_water_quality_classes": {
       "ok": true,
       "problem": null,
       "count": 284763,
-      "ms": 268
+      "ms": 137
     },
     "nj_waterbodies": {
       "ok": true,
       "problem": null,
       "count": 39774,
-      "ms": 169
+      "ms": 103
     },
     "nj_wellhead_areas": {
       "ok": true,
       "problem": null,
       "count": 6288,
-      "ms": 322
+      "ms": 146
     },
     "nj_wetland_loi_lines": {
       "ok": true,
       "problem": null,
       "count": 3847,
-      "ms": 484
+      "ms": 411
     },
     "nj_wetlands": {
       "ok": true,
       "problem": null,
       "count": 143206,
-      "ms": 1466
+      "ms": 501
     },
     "nj_wild_scenic_rivers": {
       "ok": true,
       "problem": null,
       "count": 5,
-      "ms": 273
+      "ms": 353
     }
   },
   "code_counts": {
